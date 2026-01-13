@@ -20,11 +20,15 @@
     color: #727272;
 }
 
+main > section{
+    margin-top: 130px;
+}
+
 
 .btn-primary{
     background-color: #FF900E;
     color: white;
-    padding: 20px 25px;
+    padding: 18px 25px;
     font-size: 600;
     font-size: 1.3rem;
     border: none;
@@ -52,7 +56,7 @@ header{
 
 .navbar ul li{
     list-style: none;
-    margin-right: 30px;
+    margin-left: 30px;
 }
 .navbar ul li a{
     text-decoration: none;
@@ -86,11 +90,129 @@ header{
     width: 100%;
 }
 
+/* main styles */
+main{
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+/* teams section styles */
+.teams{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.team-img-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 700px;
+}
+
+.teams-content{
+    max-width: 400px;
+}
+
+.teams-content h1{
+    font-size: 3rem;
+}
+.quicklist-1{
+    font-weight: 500;
+}
+#quicklist{
+    color: #FF900E;
+}
+
+.teams-content p{
+    font-size: 0.9rem;
+}
+
+/* features related styles */
+
+
+
+/* facts section related styles */
+.facts h1{
+    font-size: 2.5rem;
+    margin-bottom: 24px;
+}
+
+.cards-container{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 80px;
+}
+
+.cards{
+    border: 1px solid #FF900E;
+    border-radius: 8px;
+    padding: 45px;
+    text-align: center;
+}
+
+.cards img{
+    margin-bottom: 10px;
+}
+
+.cards h2{
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.cards p{
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-top: 0;
+}
 
 /* responsive media query */
 
 @media screen and (max-width:576px) {
-    .navbar, .navbar ul{
+    .navbar, .teams{
         flex-direction: column;
     }
+    .teams{
+        gap: 30px;
+    }
+
+    .navbar ul{
+        padding: 0;
+        gap: 30px;
+    }
+    .navbar ul li{
+        margin-left: 0;
+    }
+    .team-img-container{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    /* .teams-content{
+        text-align: center;
+    } */
+
+    /* facts */
+
+    .cards-container{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+/* medium device */
+@media screen and (min-width:577px) and (max-width:992px) {
+    .teams{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* facts */
+    .cards-container{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
 }
